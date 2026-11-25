@@ -7,7 +7,7 @@ This repository contains the VASP input files used in:
 "Combining matrix product states and mean-field theory to capture
 magnetic order in quasi-1D cuprates"\
 Q. Staelens, D. Verraes, D. Vrancken, T. Braeckevelt, J. Haegeman, V.
-Van Speybroeck (2026) (arXiv:2602.21695v1)
+Van Speybroeck (2026) (https://doi.org/10.1103/12gy-3xhx)
 
 The workflow consists of:
 
